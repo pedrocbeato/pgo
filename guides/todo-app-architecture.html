@@ -1,0 +1,69 @@
+<div class="guide-card">
+    <header class="guide-header">
+        <h1>Arquitetura de Sistemas: Gestor de Tarefas SPA</h1>
+        <p class="subtitle">Aprenda como organizar um projeto profissional usando JavaScript Vanilla e LocalStorage.</p>
+    </header>
+
+    <section class="guide-section">
+        <h2>1. O Conceito: Single Page Application (SPA)</h2>
+        <p>Esta aplicação é uma <strong>SPA</strong>. Embora naveguemos entre "páginas", o navegador não faz um refresh total. O JavaScript gere a transição e a persistência dos dados, proporcionando uma experiência fluida como a de uma aplicação mobile.</p>
+        
+        
+    </section>
+
+    <section class="guide-section">
+        <h2>2. A Estrutura de Camadas (Padrão MVC)</h2>
+        <p>Para o código não se tornar uma "esparguete", dividimos as responsabilidades em três camadas principais:</p>
+        
+        <table class="architecture-table">
+            <thead>
+                <tr>
+                    <th>Camada</th>
+                    <th>Ficheiros</th>
+                    <th>Responsabilidade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Dados (Model)</strong></td>
+                    <td><code>*.service.js</code></td>
+                    <td>Lida com o <code>localStorage</code>. Salva, edita e elimina dados (CRUD).</td>
+                </tr>
+                <tr>
+                    <td><strong>Interface (View)</strong></td>
+                    <td><code>*.ui.js</code></td>
+                    <td>Manipula o DOM. Escuta cliques e desenha as tarefas no ecrã.</td>
+                </tr>
+                <tr>
+                    <td><strong>Controlo (Logic)</strong></td>
+                    <td><code>app.js</code> / <code>auth.guard.js</code></td>
+                    <td>Faz a segurança (login) e inicializa a aplicação.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="guide-section">
+        <h2>3. Fluxo de Dados: O Caminho de uma Tarefa</h2>
+        <p>Quando um utilizador clica em "Adicionar Tarefa", acontece o seguinte processo invisível:</p>
+        <ol class="flow-list">
+            <li><strong>UI Script:</strong> Captura os dados do formulário HTML.</li>
+            <li><strong>Service:</strong> Recebe os dados, valida e converte para JSON com <code>JSON.stringify()</code>.</li>
+            <li><strong>LocalStorage:</strong> O navegador guarda a string permanentemente no disco.</li>
+            <li><strong>UI Script:</strong> Limpa o formulário e redesenha a lista atualizada para o utilizador.</li>
+        </ol>
+    </section>
+
+    <section class="guide-section">
+        <h2>4. Bibliotecas Externas</h2>
+        <p>Para funcionalidades complexas, não reinventamos a roda. Utilizamos:</p>
+        <ul>
+            <li><strong>Chart.js:</strong> Para transformar dados de texto em gráficos visuais no Dashboard.</li>
+            <li><strong>FullCalendar:</strong> Para organizar as tarefas numa grelha temporal interativa.</li>
+        </ul>
+    </section>
+
+    <footer class="guide-footer">
+        <p><strong>Dica de Estudo:</strong> Tente encontrar no código onde o <code>AuthService</code> verifica se o utilizador já existe. É aí que a lógica de negócio acontece!</p>
+    </footer>
+</div>
