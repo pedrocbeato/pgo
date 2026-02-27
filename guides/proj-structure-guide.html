@@ -1,0 +1,66 @@
+<div class="guide-card">
+    <header class="guide-header">
+        <h1>Guia Rápido: Estrutura de Projeto Web</h1>
+        <p class="subtitle">O checklist essencial antes de escrever a primeira linha de código.</p>
+    </header>
+
+    <section class="guide-section">
+        <h2>1. Organização de Pastas</h2>
+        <p>A regra de ouro: <strong>1 projeto = 1 pasta</strong>. Mantenha o nome simples, em minúsculas e sem espaços.</p>
+        <div class="folder-structure">
+            📁 meu-projeto-web<br>
+            ├── 📄 index.html<br>
+            ├── 📄 script.js<br>
+            └── 📄 style.css (opcional)
+        </div>
+        <div class="file-info">
+            <div class="file-tag"><strong>HTML:</strong> A estrutura (os ossos).</div>
+            <div class="file-tag"><strong>JS:</strong> A lógica (o cérebro).</div>
+            <div class="file-tag"><strong>CSS:</strong> O visual (a pele).</div>
+        </div>
+    </section>
+
+    <section class="guide-section">
+        <h2>2. Estrutura Base (index.html)</h2>
+        <p>No VS Code, use o atalho <code>!</code> + <code>Tab</code>. Não esqueça de ligar o script antes de fechar o <code>body</code>.</p>
+        <div class="step-box">
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Projeto Web&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- O motor do projeto --&gt;
+  &lt;script src="script.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </div>
+    </section>
+
+    <section class="guide-section">
+        <h2>3. O Teste de Conexão</h2>
+        <p>Antes de programar, confirme se o JavaScript está a "falar" com o HTML:</p>
+        <ol>
+            <li>No <code>script.js</code> escreva: <code>console.log("OK!");</code></li>
+            <li>Abra o <strong>Live Server</strong> (Botão direito no HTML).</li>
+            <li>Abra a <strong>Consola (F12)</strong> e procure a mensagem.</li>
+        </ol>
+        <p><em>"Se não aparecer na consola, não avance para o código."</em></p>
+    </section>
+
+    <section class="guide-section">
+        <h2>Resumo: Ordem de Trabalho</h2>
+        <table class="summary-table">
+            <tr><td><span class="badge">1</span> Criar pasta e ficheiros</td></tr>
+            <tr><td><span class="badge">2</span> Ligar o <code>script.js</code> no HTML</td></tr>
+            <tr><td><span class="badge">3</span> Iniciar Live Server e Consola</td></tr>
+            <tr><td><span class="badge">4</span> Validar conexão e começar!</td></tr>
+        </table>
+    </section>
+
+    <footer class="guide-footer">
+        <p>💡 <strong>Dica de Nomenclatura:</strong> Use <code>camelCase</code> para IDs no HTML (ex: <code>btnSalvar</code>) e <code>hífen</code> para ficheiros.</p>
+    </footer>
+</div>
