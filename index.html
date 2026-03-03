@@ -13,14 +13,59 @@
             <div class="sidebar-header">
                 <h2>Class Guides</h2>
             </div>
-            <ul class="nav-links">
+            <!-- <ul class="nav-links">
                 <li><a href="#" onclick="fetchPage('guides/test-page.html')">Home</a></li>
-                <li class="section-title">Module 1</li>
+                <li class="section-title">Essential Guides</li>
                 <li><a href="#" onclick="fetchPage('guides/todo-app-architecture.html')">To Do App Architecture</a></li>
                 <li><a href="#" onclick="fetchPage('guides/proj-structure-guide.html')">Guia de Estructura do Web Projecto Simples</a></li>
+                
+                <li class="section-title">JS Exercises</li>
+                <li><a href="#" onclick="fetchPage('guides/javascript-ex1.html')">JS exercise 1</a></li>
+                <li><a href="#" onclick="fetchPage('guides/javascript-ex2.html')">JS exercise 2</a></li>
+                
+                <li class="section-title">Resources</li>
+                <li><a href="#" onclick="fetchPage('guides/cheatsheet.html')">Syntax Cheatsheet</a></li>
+            </ul> -->
+
+
+            <ul class="nav-links">
+                <li><a href="#" onclick="fetchPage('guides/test-page.html')">Home</a></li>
+
+                <li class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion('year10')">
+                        Year 10: Fundamentals <span class="arrow" id="arrow-year10">▼</span>
+                    </div>
+                    <ul class="submenu" id="year10">
+                        <li><a href="#" onclick="fetchPage('guides/proj-structure-guide.html')">Web Project Structure</a></li>
+                        <li><a href="#" onclick="fetchPage('guides/javascript-ex1.html')">JS Basics Exercise</a></li>
+                    </ul>
+                </li>
+
+                <li class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion('year11')">
+                        Year 11: Application <span class="arrow" id="arrow-year11">▼</span>
+                    </div>
+                    <ul class="submenu" id="year11">
+                        <li><a href="#" onclick="fetchPage('guides/todo-app-architecture.html')">To-Do App Architecture</a></li>
+                        <li><a href="#" onclick="fetchPage('guides/javascript-ex2.html')">Advanced JS Exercise</a></li>
+                    </ul>
+                </li>
+
+                <li class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion('year12')">
+                        Year 12: Projects <span class="arrow" id="arrow-year12">▼</span>
+                    </div>
+                    <ul class="submenu" id="year12">
+                        <li><a href="#" onclick="fetchPage('guides/final-project.html')">Final Project Rubric</a></li>
+                        <li><a href="#" onclick="fetchPage('guides/exam-prep.html')">Exam Preparation</a></li>
+                    </ul>
+                </li>
+
                 <li class="section-title">Resources</li>
                 <li><a href="#" onclick="fetchPage('guides/cheatsheet.html')">Syntax Cheatsheet</a></li>
             </ul>
+
+
         </nav>
 
         <main class="main-content">

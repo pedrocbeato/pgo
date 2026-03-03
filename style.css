@@ -151,3 +151,68 @@ body {
     border-left: 5px solid #4dabf7;
     margin-top: 2rem;
 }
+
+/* --- Updated Accordion Styling --- */
+
+/* The clickable header */
+.accordion-header {
+    padding: 0.8rem 0;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ced4da;
+    border-bottom: 1px solid #2d2f39;
+    transition: color 0.2s ease;
+}
+
+.accordion-header:hover {
+    color: #fff;
+}
+
+/* The Arrow Icon */
+.arrow {
+    font-size: 0.6rem;
+    transition: transform 0.3s ease;
+    color: #666;
+}
+
+/* When active: rotate arrow and highlight text */
+.accordion-item.active .accordion-header {
+    color: #4dabf7;
+    border-bottom-color: transparent; /* Cleaner look when open */
+}
+
+.accordion-item.active .arrow {
+    transform: rotate(180deg);
+    color: #4dabf7;
+}
+
+/* The Hidden List */
+.submenu {
+    max-height: 0;
+    overflow: hidden;
+    list-style: none;
+    transition: max-height 0.3s ease-out; /* Smooth slide effect */
+    background-color: #242731; /* Slightly lighter than sidebar for contrast */
+    border-radius: 4px;
+}
+
+/* When the parent is active, expand the menu */
+.accordion-item.active .submenu {
+    max-height: 500px; /* Large enough to fit content */
+    margin-bottom: 10px;
+}
+
+/* Links inside the submenu */
+.submenu li a {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+    border-bottom: none; /* Remove lines inside the submenu */
+}
+
+.submenu li a:hover {
+    background-color: #2d2f39;
+    padding-left: 1.2rem;
+}
